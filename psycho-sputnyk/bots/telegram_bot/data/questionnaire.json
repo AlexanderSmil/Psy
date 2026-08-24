@@ -1,0 +1,1946 @@
+[
+  {
+    "id": "q001",
+    "schema_id": "abandonment",
+    "schema_order": 1,
+    "item_in_schema": 1,
+    "domain": 1,
+    "text": "Мені важко довіряти, що близькі люди залишаться поруч надовго.",
+    "reverse": false
+  },
+  {
+    "id": "q002",
+    "schema_id": "abandonment",
+    "schema_order": 1,
+    "item_in_schema": 2,
+    "domain": 1,
+    "text": "Я часто чекаю, що стосунки раптово завершаться.",
+    "reverse": false
+  },
+  {
+    "id": "q003",
+    "schema_id": "abandonment",
+    "schema_order": 1,
+    "item_in_schema": 3,
+    "domain": 1,
+    "text": "Коли партнер/подруга затримується без пояснень, я одразу тривожусь, що щось сталося з нашими стосунками.",
+    "reverse": false
+  },
+  {
+    "id": "q004",
+    "schema_id": "abandonment",
+    "schema_order": 1,
+    "item_in_schema": 4,
+    "domain": 1,
+    "text": "Я боюся сильно прив'язуватись, бо, зрештою, все одно втрачу цю людину.",
+    "reverse": false
+  },
+  {
+    "id": "q005",
+    "schema_id": "abandonment",
+    "schema_order": 1,
+    "item_in_schema": 5,
+    "domain": 1,
+    "text": "У дитинстві я відчував(ла), що важливі для мене люди можуть зникнути в будь-який момент.",
+    "reverse": false
+  },
+  {
+    "id": "q006",
+    "schema_id": "abandonment",
+    "schema_order": 1,
+    "item_in_schema": 6,
+    "domain": 1,
+    "text": "Мені важко залишатись на самоті навіть недовго — накочує тривога.",
+    "reverse": false
+  },
+  {
+    "id": "q007",
+    "schema_id": "abandonment",
+    "schema_order": 1,
+    "item_in_schema": 7,
+    "domain": 1,
+    "text": "Я схильний(а) чіплятися за стосунки, навіть коли вони мене не влаштовують.",
+    "reverse": false
+  },
+  {
+    "id": "q008",
+    "schema_id": "abandonment",
+    "schema_order": 1,
+    "item_in_schema": 8,
+    "domain": 1,
+    "text": "Думка про розлучення чи розрив стосунків викликає в мене панічний страх.",
+    "reverse": false
+  },
+  {
+    "id": "q009",
+    "schema_id": "abandonment",
+    "schema_order": 1,
+    "item_in_schema": 9,
+    "domain": 1,
+    "text": "Я часто перевіряю, чи все ще важливий(а) я для близьких людей.",
+    "reverse": false
+  },
+  {
+    "id": "q010",
+    "schema_id": "abandonment",
+    "schema_order": 1,
+    "item_in_schema": 10,
+    "domain": 1,
+    "text": "Відчуваю нестабільність навіть у стосунках, які об'єктивно є надійними.",
+    "reverse": false
+  },
+  {
+    "id": "q011",
+    "schema_id": "abandonment",
+    "schema_order": 1,
+    "item_in_schema": 11,
+    "domain": 1,
+    "text": "Я можу закінчити стосунки першим(ою), щоб випередити можливе покинення.",
+    "reverse": false
+  },
+  {
+    "id": "q012",
+    "schema_id": "abandonment",
+    "schema_order": 1,
+    "item_in_schema": 12,
+    "domain": 1,
+    "text": "Я вірю, що можу розраховувати на постійність важливих для мене людей.",
+    "reverse": true
+  },
+  {
+    "id": "q013",
+    "schema_id": "mistrust",
+    "schema_order": 2,
+    "item_in_schema": 1,
+    "domain": 1,
+    "text": "Я насторожено ставлюсь до намірів інших людей.",
+    "reverse": false
+  },
+  {
+    "id": "q014",
+    "schema_id": "mistrust",
+    "schema_order": 2,
+    "item_in_schema": 2,
+    "domain": 1,
+    "text": "Мені здається, що мене можуть використати чи скривдити.",
+    "reverse": false
+  },
+  {
+    "id": "q015",
+    "schema_id": "mistrust",
+    "schema_order": 2,
+    "item_in_schema": 3,
+    "domain": 1,
+    "text": "Мені важко ділитися особистим, бо очікую, що це можуть використати проти мене.",
+    "reverse": false
+  },
+  {
+    "id": "q016",
+    "schema_id": "mistrust",
+    "schema_order": 2,
+    "item_in_schema": 4,
+    "domain": 1,
+    "text": "Я часто підозрюю приховані мотиви навіть у доброзичливих людей.",
+    "reverse": false
+  },
+  {
+    "id": "q017",
+    "schema_id": "mistrust",
+    "schema_order": 2,
+    "item_in_schema": 5,
+    "domain": 1,
+    "text": "У минулому мене зраджували або використовували люди, яким я довіряв(ла).",
+    "reverse": false
+  },
+  {
+    "id": "q018",
+    "schema_id": "mistrust",
+    "schema_order": 2,
+    "item_in_schema": 6,
+    "domain": 1,
+    "text": "Я готуюсь до того, що мене підведуть, навіть коли немає явних причин.",
+    "reverse": false
+  },
+  {
+    "id": "q019",
+    "schema_id": "mistrust",
+    "schema_order": 2,
+    "item_in_schema": 7,
+    "domain": 1,
+    "text": "Мені важко розслабитись у присутності нових людей.",
+    "reverse": false
+  },
+  {
+    "id": "q020",
+    "schema_id": "mistrust",
+    "schema_order": 2,
+    "item_in_schema": 8,
+    "domain": 1,
+    "text": "Я перевіряю слова та дії людей на предмет прихованого обману.",
+    "reverse": false
+  },
+  {
+    "id": "q021",
+    "schema_id": "mistrust",
+    "schema_order": 2,
+    "item_in_schema": 9,
+    "domain": 1,
+    "text": "Відчуваю, що маю захищатись від інших емоційно.",
+    "reverse": false
+  },
+  {
+    "id": "q022",
+    "schema_id": "mistrust",
+    "schema_order": 2,
+    "item_in_schema": 10,
+    "domain": 1,
+    "text": "Я вважаю більшість людей загалом чесними і надійними.",
+    "reverse": true
+  },
+  {
+    "id": "q023",
+    "schema_id": "mistrust",
+    "schema_order": 2,
+    "item_in_schema": 11,
+    "domain": 1,
+    "text": "Мені важко попросити про допомогу, бо боюсь, що це використають проти мене.",
+    "reverse": false
+  },
+  {
+    "id": "q024",
+    "schema_id": "mistrust",
+    "schema_order": 2,
+    "item_in_schema": 12,
+    "domain": 1,
+    "text": "Я запам'ятовую випадки, коли мене підвели, і це впливає на мою довіру надовго.",
+    "reverse": false
+  },
+  {
+    "id": "q025",
+    "schema_id": "emotional_deprivation",
+    "schema_order": 3,
+    "item_in_schema": 1,
+    "domain": 1,
+    "text": "Відчуваю, що мене рідко по-справжньому розуміють.",
+    "reverse": false
+  },
+  {
+    "id": "q026",
+    "schema_id": "emotional_deprivation",
+    "schema_order": 3,
+    "item_in_schema": 2,
+    "domain": 1,
+    "text": "Мені бракує теплоти й турботи від оточення.",
+    "reverse": false
+  },
+  {
+    "id": "q027",
+    "schema_id": "emotional_deprivation",
+    "schema_order": 3,
+    "item_in_schema": 3,
+    "domain": 1,
+    "text": "Я почуваюсь самотнім(ьою), навіть коли перебуваю серед людей.",
+    "reverse": false
+  },
+  {
+    "id": "q028",
+    "schema_id": "emotional_deprivation",
+    "schema_order": 3,
+    "item_in_schema": 4,
+    "domain": 1,
+    "text": "Мені здається, що ніхто не помічає моїх емоційних потреб.",
+    "reverse": false
+  },
+  {
+    "id": "q029",
+    "schema_id": "emotional_deprivation",
+    "schema_order": 3,
+    "item_in_schema": 5,
+    "domain": 1,
+    "text": "У дитинстві мені бракувало підтримки й ніжності від близьких.",
+    "reverse": false
+  },
+  {
+    "id": "q030",
+    "schema_id": "emotional_deprivation",
+    "schema_order": 3,
+    "item_in_schema": 6,
+    "domain": 1,
+    "text": "Я рідко очікую, що хтось захоче по-справжньому мене вислухати.",
+    "reverse": false
+  },
+  {
+    "id": "q031",
+    "schema_id": "emotional_deprivation",
+    "schema_order": 3,
+    "item_in_schema": 7,
+    "domain": 1,
+    "text": "Відчуваю емоційну порожнечу навіть у близьких стосунках.",
+    "reverse": false
+  },
+  {
+    "id": "q032",
+    "schema_id": "emotional_deprivation",
+    "schema_order": 3,
+    "item_in_schema": 8,
+    "domain": 1,
+    "text": "Мені важко попросити про емоційну підтримку.",
+    "reverse": false
+  },
+  {
+    "id": "q033",
+    "schema_id": "emotional_deprivation",
+    "schema_order": 3,
+    "item_in_schema": 9,
+    "domain": 1,
+    "text": "Я звик(ла) розраховувати лише на себе в емоційних питаннях.",
+    "reverse": false
+  },
+  {
+    "id": "q034",
+    "schema_id": "emotional_deprivation",
+    "schema_order": 3,
+    "item_in_schema": 10,
+    "domain": 1,
+    "text": "Є люди, які щиро й глибоко піклуються про мене.",
+    "reverse": true
+  },
+  {
+    "id": "q035",
+    "schema_id": "emotional_deprivation",
+    "schema_order": 3,
+    "item_in_schema": 11,
+    "domain": 1,
+    "text": "Мені здається, що мої почуття нікого особливо не цікавлять.",
+    "reverse": false
+  },
+  {
+    "id": "q036",
+    "schema_id": "emotional_deprivation",
+    "schema_order": 3,
+    "item_in_schema": 12,
+    "domain": 1,
+    "text": "Я відчуваю дефіцит уваги й тепла в стосунках, навіть коли партнер намагається.",
+    "reverse": false
+  },
+  {
+    "id": "q037",
+    "schema_id": "defectiveness",
+    "schema_order": 4,
+    "item_in_schema": 1,
+    "domain": 1,
+    "text": "У глибині душі відчуваю, що зі мною щось не так.",
+    "reverse": false
+  },
+  {
+    "id": "q038",
+    "schema_id": "defectiveness",
+    "schema_order": 4,
+    "item_in_schema": 2,
+    "domain": 1,
+    "text": "Боюся, що люди відвернуться, якщо дізнаються мене справжнього.",
+    "reverse": false
+  },
+  {
+    "id": "q039",
+    "schema_id": "defectiveness",
+    "schema_order": 4,
+    "item_in_schema": 3,
+    "domain": 1,
+    "text": "Мені соромно за деякі свої риси чи почуття.",
+    "reverse": false
+  },
+  {
+    "id": "q040",
+    "schema_id": "defectiveness",
+    "schema_order": 4,
+    "item_in_schema": 4,
+    "domain": 1,
+    "text": "Я порівнюю себе з іншими і відчуваю себе гіршим(ою).",
+    "reverse": false
+  },
+  {
+    "id": "q041",
+    "schema_id": "defectiveness",
+    "schema_order": 4,
+    "item_in_schema": 5,
+    "domain": 1,
+    "text": "Мені важко прийняти компліменти — здається, що я їх не заслуговую.",
+    "reverse": false
+  },
+  {
+    "id": "q042",
+    "schema_id": "defectiveness",
+    "schema_order": 4,
+    "item_in_schema": 6,
+    "domain": 1,
+    "text": "Я приховую частини себе, бо боюсь осуду.",
+    "reverse": false
+  },
+  {
+    "id": "q043",
+    "schema_id": "defectiveness",
+    "schema_order": 4,
+    "item_in_schema": 7,
+    "domain": 1,
+    "text": "Відчуваю, що недостатньо хороший(а), щоб мене любили просто так.",
+    "reverse": false
+  },
+  {
+    "id": "q044",
+    "schema_id": "defectiveness",
+    "schema_order": 4,
+    "item_in_schema": 8,
+    "domain": 1,
+    "text": "Критика від інших підтверджує те, що я і так про себе думаю.",
+    "reverse": false
+  },
+  {
+    "id": "q045",
+    "schema_id": "defectiveness",
+    "schema_order": 4,
+    "item_in_schema": 9,
+    "domain": 1,
+    "text": "Мені важко повірити, що мене можна любити безумовно.",
+    "reverse": false
+  },
+  {
+    "id": "q046",
+    "schema_id": "defectiveness",
+    "schema_order": 4,
+    "item_in_schema": 10,
+    "domain": 1,
+    "text": "Я приймаю себе таким(ою), яким(ою) є, з недоліками й перевагами.",
+    "reverse": true
+  },
+  {
+    "id": "q047",
+    "schema_id": "defectiveness",
+    "schema_order": 4,
+    "item_in_schema": 11,
+    "domain": 1,
+    "text": "Я боюсь близькості, бо близька людина побачить мої \"справжні\" вади.",
+    "reverse": false
+  },
+  {
+    "id": "q048",
+    "schema_id": "defectiveness",
+    "schema_order": 4,
+    "item_in_schema": 12,
+    "domain": 1,
+    "text": "Відчуття внутрішньої \"поламаності\" супроводжує мене здебільшого життя.",
+    "reverse": false
+  },
+  {
+    "id": "q049",
+    "schema_id": "social_isolation",
+    "schema_order": 5,
+    "item_in_schema": 1,
+    "domain": 1,
+    "text": "Відчуваю себе іншим(ою) порівняно з іншими людьми.",
+    "reverse": false
+  },
+  {
+    "id": "q050",
+    "schema_id": "social_isolation",
+    "schema_order": 5,
+    "item_in_schema": 2,
+    "domain": 1,
+    "text": "Мені важко відчути приналежність до групи.",
+    "reverse": false
+  },
+  {
+    "id": "q051",
+    "schema_id": "social_isolation",
+    "schema_order": 5,
+    "item_in_schema": 3,
+    "domain": 1,
+    "text": "На заходах чи в компаніях я почуваюсь стороннім(ьою) спостерігачем.",
+    "reverse": false
+  },
+  {
+    "id": "q052",
+    "schema_id": "social_isolation",
+    "schema_order": 5,
+    "item_in_schema": 4,
+    "domain": 1,
+    "text": "Мені здається, що я не вписуюсь у жодну соціальну групу.",
+    "reverse": false
+  },
+  {
+    "id": "q053",
+    "schema_id": "social_isolation",
+    "schema_order": 5,
+    "item_in_schema": 5,
+    "domain": 1,
+    "text": "Я уникаю групових активностей, бо очікую відчуження.",
+    "reverse": false
+  },
+  {
+    "id": "q054",
+    "schema_id": "social_isolation",
+    "schema_order": 5,
+    "item_in_schema": 6,
+    "domain": 1,
+    "text": "Відчуваю, що моє життя чи досвід відрізняється від досвіду більшості.",
+    "reverse": false
+  },
+  {
+    "id": "q055",
+    "schema_id": "social_isolation",
+    "schema_order": 5,
+    "item_in_schema": 7,
+    "domain": 1,
+    "text": "Мені важко знайти \"своїх\" людей.",
+    "reverse": false
+  },
+  {
+    "id": "q056",
+    "schema_id": "social_isolation",
+    "schema_order": 5,
+    "item_in_schema": 8,
+    "domain": 1,
+    "text": "Я почуваюсь самотнім(ьою) у натовпі.",
+    "reverse": false
+  },
+  {
+    "id": "q057",
+    "schema_id": "social_isolation",
+    "schema_order": 5,
+    "item_in_schema": 9,
+    "domain": 1,
+    "text": "Відчуваю дистанцію між собою та колегами/однокласниками навіть у дружній атмосфері.",
+    "reverse": false
+  },
+  {
+    "id": "q058",
+    "schema_id": "social_isolation",
+    "schema_order": 5,
+    "item_in_schema": 10,
+    "domain": 1,
+    "text": "Я легко відчуваю зв'язок і приналежність до груп людей.",
+    "reverse": true
+  },
+  {
+    "id": "q059",
+    "schema_id": "social_isolation",
+    "schema_order": 5,
+    "item_in_schema": 11,
+    "domain": 1,
+    "text": "Здається, що інші люди мають щось спільне між собою, чого не маю я.",
+    "reverse": false
+  },
+  {
+    "id": "q060",
+    "schema_id": "social_isolation",
+    "schema_order": 5,
+    "item_in_schema": 12,
+    "domain": 1,
+    "text": "Мені некомфортно, коли треба приєднатись до нової спільноти чи компанії.",
+    "reverse": false
+  },
+  {
+    "id": "q061",
+    "schema_id": "dependence",
+    "schema_order": 6,
+    "item_in_schema": 1,
+    "domain": 2,
+    "text": "Мені важко приймати рішення самостійно.",
+    "reverse": false
+  },
+  {
+    "id": "q062",
+    "schema_id": "dependence",
+    "schema_order": 6,
+    "item_in_schema": 2,
+    "domain": 2,
+    "text": "Часто сумніваюсь у власній здатності впоратись із завданням.",
+    "reverse": false
+  },
+  {
+    "id": "q063",
+    "schema_id": "dependence",
+    "schema_order": 6,
+    "item_in_schema": 3,
+    "domain": 2,
+    "text": "Мені потрібне підтвердження від інших, перш ніж я щось зроблю.",
+    "reverse": false
+  },
+  {
+    "id": "q064",
+    "schema_id": "dependence",
+    "schema_order": 6,
+    "item_in_schema": 4,
+    "domain": 2,
+    "text": "Уникаю нових обов'язків, бо боюсь не впоратись.",
+    "reverse": false
+  },
+  {
+    "id": "q065",
+    "schema_id": "dependence",
+    "schema_order": 6,
+    "item_in_schema": 5,
+    "domain": 2,
+    "text": "Мені простіше, коли хтось інший бере відповідальність на себе.",
+    "reverse": false
+  },
+  {
+    "id": "q066",
+    "schema_id": "dependence",
+    "schema_order": 6,
+    "item_in_schema": 6,
+    "domain": 2,
+    "text": "У побутових чи фінансових питаннях я почуваюсь безпорадним(ою).",
+    "reverse": false
+  },
+  {
+    "id": "q067",
+    "schema_id": "dependence",
+    "schema_order": 6,
+    "item_in_schema": 7,
+    "domain": 2,
+    "text": "Питаю поради навіть у простих щоденних ситуаціях.",
+    "reverse": false
+  },
+  {
+    "id": "q068",
+    "schema_id": "dependence",
+    "schema_order": 6,
+    "item_in_schema": 8,
+    "domain": 2,
+    "text": "Мені важко почати справу без чиєїсь підтримки чи схвалення.",
+    "reverse": false
+  },
+  {
+    "id": "q069",
+    "schema_id": "dependence",
+    "schema_order": 6,
+    "item_in_schema": 9,
+    "domain": 2,
+    "text": "Відчуваю тривогу, коли доводиться діяти самостійно у новій ситуації.",
+    "reverse": false
+  },
+  {
+    "id": "q070",
+    "schema_id": "dependence",
+    "schema_order": 6,
+    "item_in_schema": 10,
+    "domain": 2,
+    "text": "Я довіряю власним рішенням і здатності впоратись із труднощами.",
+    "reverse": true
+  },
+  {
+    "id": "q071",
+    "schema_id": "dependence",
+    "schema_order": 6,
+    "item_in_schema": 11,
+    "domain": 2,
+    "text": "Боюсь, що без сторонньої допомоги наламаю дров.",
+    "reverse": false
+  },
+  {
+    "id": "q072",
+    "schema_id": "dependence",
+    "schema_order": 6,
+    "item_in_schema": 12,
+    "domain": 2,
+    "text": "Мені некомфортно бути єдиним відповідальним за важливий результат.",
+    "reverse": false
+  },
+  {
+    "id": "q073",
+    "schema_id": "vulnerability",
+    "schema_order": 7,
+    "item_in_schema": 1,
+    "domain": 2,
+    "text": "Постійно очікую, що станеться щось погане.",
+    "reverse": false
+  },
+  {
+    "id": "q074",
+    "schema_id": "vulnerability",
+    "schema_order": 7,
+    "item_in_schema": 2,
+    "domain": 2,
+    "text": "Тривожуся про здоров'я, фінанси чи безпеку більше, ніж інші.",
+    "reverse": false
+  },
+  {
+    "id": "q075",
+    "schema_id": "vulnerability",
+    "schema_order": 7,
+    "item_in_schema": 3,
+    "domain": 2,
+    "text": "Мене лякають думки про можливі катастрофи чи нещасні випадки.",
+    "reverse": false
+  },
+  {
+    "id": "q076",
+    "schema_id": "vulnerability",
+    "schema_order": 7,
+    "item_in_schema": 4,
+    "domain": 2,
+    "text": "Я схильний(а) уявляти найгірший сценарій розвитку подій.",
+    "reverse": false
+  },
+  {
+    "id": "q077",
+    "schema_id": "vulnerability",
+    "schema_order": 7,
+    "item_in_schema": 5,
+    "domain": 2,
+    "text": "Мені важко почуватись у безпеці навіть у спокійних обставинах.",
+    "reverse": false
+  },
+  {
+    "id": "q078",
+    "schema_id": "vulnerability",
+    "schema_order": 7,
+    "item_in_schema": 6,
+    "domain": 2,
+    "text": "Відчуваю тривогу через здоров'я — своє чи близьких — без явного приводу.",
+    "reverse": false
+  },
+  {
+    "id": "q079",
+    "schema_id": "vulnerability",
+    "schema_order": 7,
+    "item_in_schema": 7,
+    "domain": 2,
+    "text": "Уникаю певних місць чи ситуацій через страх, що там може статися щось погане.",
+    "reverse": false
+  },
+  {
+    "id": "q080",
+    "schema_id": "vulnerability",
+    "schema_order": 7,
+    "item_in_schema": 8,
+    "domain": 2,
+    "text": "Мені важко розслабитись, бо мозок постійно шукає загрози.",
+    "reverse": false
+  },
+  {
+    "id": "q081",
+    "schema_id": "vulnerability",
+    "schema_order": 7,
+    "item_in_schema": 9,
+    "domain": 2,
+    "text": "Фінансова нестабільність (навіть гіпотетична) викликає сильну тривогу.",
+    "reverse": false
+  },
+  {
+    "id": "q082",
+    "schema_id": "vulnerability",
+    "schema_order": 7,
+    "item_in_schema": 10,
+    "domain": 2,
+    "text": "Я загалом відчуваю, що світ достатньо безпечне місце.",
+    "reverse": true
+  },
+  {
+    "id": "q083",
+    "schema_id": "vulnerability",
+    "schema_order": 7,
+    "item_in_schema": 11,
+    "domain": 2,
+    "text": "Готую \"плани на випадок катастрофи\" навіть для малоймовірних подій.",
+    "reverse": false
+  },
+  {
+    "id": "q084",
+    "schema_id": "vulnerability",
+    "schema_order": 7,
+    "item_in_schema": 12,
+    "domain": 2,
+    "text": "Новини про нещастя інших людей підсилюють мою власну тривогу за себе.",
+    "reverse": false
+  },
+  {
+    "id": "q085",
+    "schema_id": "enmeshment",
+    "schema_order": 8,
+    "item_in_schema": 1,
+    "domain": 2,
+    "text": "Мені важко відокремити власні бажання від бажань близької людини.",
+    "reverse": false
+  },
+  {
+    "id": "q086",
+    "schema_id": "enmeshment",
+    "schema_order": 8,
+    "item_in_schema": 2,
+    "domain": 2,
+    "text": "Відчуваю провину, коли роблю щось не в інтересах родини.",
+    "reverse": false
+  },
+  {
+    "id": "q087",
+    "schema_id": "enmeshment",
+    "schema_order": 8,
+    "item_in_schema": 3,
+    "domain": 2,
+    "text": "Мені важко визначити, чого я хочу окремо від думки близьких.",
+    "reverse": false
+  },
+  {
+    "id": "q088",
+    "schema_id": "enmeshment",
+    "schema_order": 8,
+    "item_in_schema": 4,
+    "domain": 2,
+    "text": "Моя ідентичність значною мірою залежить від стосунків із батьками чи партнером.",
+    "reverse": false
+  },
+  {
+    "id": "q089",
+    "schema_id": "enmeshment",
+    "schema_order": 8,
+    "item_in_schema": 5,
+    "domain": 2,
+    "text": "Я почуваюсь винним(ою), коли віддаляюсь емоційно від близької людини.",
+    "reverse": false
+  },
+  {
+    "id": "q090",
+    "schema_id": "enmeshment",
+    "schema_order": 8,
+    "item_in_schema": 6,
+    "domain": 2,
+    "text": "Мені складно ухвалювати рішення, які можуть засмутити родину.",
+    "reverse": false
+  },
+  {
+    "id": "q091",
+    "schema_id": "enmeshment",
+    "schema_order": 8,
+    "item_in_schema": 7,
+    "domain": 2,
+    "text": "Відчуваю, що \"злився(лась)\" з думками чи емоціями значущої людини.",
+    "reverse": false
+  },
+  {
+    "id": "q092",
+    "schema_id": "enmeshment",
+    "schema_order": 8,
+    "item_in_schema": 8,
+    "domain": 2,
+    "text": "Мені бракує чіткого відчуття \"хто я є\" окремо від інших.",
+    "reverse": false
+  },
+  {
+    "id": "q093",
+    "schema_id": "enmeshment",
+    "schema_order": 8,
+    "item_in_schema": 9,
+    "domain": 2,
+    "text": "Я підлаштовую власні плани під очікування родини навіть у дорослому віці.",
+    "reverse": false
+  },
+  {
+    "id": "q094",
+    "schema_id": "enmeshment",
+    "schema_order": 8,
+    "item_in_schema": 10,
+    "domain": 2,
+    "text": "Я маю власну ідентичність, окрему від стосунків із важливими людьми.",
+    "reverse": true
+  },
+  {
+    "id": "q095",
+    "schema_id": "enmeshment",
+    "schema_order": 8,
+    "item_in_schema": 11,
+    "domain": 2,
+    "text": "Віддалення від близької людини викликає в мене відчуття втрати частини себе.",
+    "reverse": false
+  },
+  {
+    "id": "q096",
+    "schema_id": "enmeshment",
+    "schema_order": 8,
+    "item_in_schema": 12,
+    "domain": 2,
+    "text": "Мені важко витримати незгоду з батьками чи партнером щодо важливих життєвих виборів.",
+    "reverse": false
+  },
+  {
+    "id": "q097",
+    "schema_id": "failure",
+    "schema_order": 9,
+    "item_in_schema": 1,
+    "domain": 2,
+    "text": "Порівнюю себе з іншими і відчуваю, що відстаю.",
+    "reverse": false
+  },
+  {
+    "id": "q098",
+    "schema_id": "failure",
+    "schema_order": 9,
+    "item_in_schema": 2,
+    "domain": 2,
+    "text": "Вважаю, що менш здібний(а) в кар'єрі чи навчанні, ніж однолітки.",
+    "reverse": false
+  },
+  {
+    "id": "q099",
+    "schema_id": "failure",
+    "schema_order": 9,
+    "item_in_schema": 3,
+    "domain": 2,
+    "text": "Очікую, що зазнаю невдачі в нових починаннях.",
+    "reverse": false
+  },
+  {
+    "id": "q100",
+    "schema_id": "failure",
+    "schema_order": 9,
+    "item_in_schema": 4,
+    "domain": 2,
+    "text": "Мені здається, що успіхи інших підкреслюють мої власні провали.",
+    "reverse": false
+  },
+  {
+    "id": "q101",
+    "schema_id": "failure",
+    "schema_order": 9,
+    "item_in_schema": 5,
+    "domain": 2,
+    "text": "Уникаю викликів, бо переконаний(а), що не впораюсь.",
+    "reverse": false
+  },
+  {
+    "id": "q102",
+    "schema_id": "failure",
+    "schema_order": 9,
+    "item_in_schema": 6,
+    "domain": 2,
+    "text": "Мені важко визнати власні досягнення як щось значуще.",
+    "reverse": false
+  },
+  {
+    "id": "q103",
+    "schema_id": "failure",
+    "schema_order": 9,
+    "item_in_schema": 7,
+    "domain": 2,
+    "text": "Відчуваю, що постійно \"не дотягую\" до рівня інших у важливих сферах.",
+    "reverse": false
+  },
+  {
+    "id": "q104",
+    "schema_id": "failure",
+    "schema_order": 9,
+    "item_in_schema": 8,
+    "domain": 2,
+    "text": "Страх невдачі впливає на мої рішення частіше, ніж бажання досягти успіху.",
+    "reverse": false
+  },
+  {
+    "id": "q105",
+    "schema_id": "failure",
+    "schema_order": 9,
+    "item_in_schema": 9,
+    "domain": 2,
+    "text": "Я відкладаю важливі справи, бо боюсь підтвердити, що не здатний(а) впоратись.",
+    "reverse": false
+  },
+  {
+    "id": "q106",
+    "schema_id": "failure",
+    "schema_order": 9,
+    "item_in_schema": 10,
+    "domain": 2,
+    "text": "Я вважаю себе загалом компетентною і здатною людиною у важливих для мене сферах.",
+    "reverse": true
+  },
+  {
+    "id": "q107",
+    "schema_id": "failure",
+    "schema_order": 9,
+    "item_in_schema": 11,
+    "domain": 2,
+    "text": "Мої минулі невдачі здаються доказом того, що і надалі так буде.",
+    "reverse": false
+  },
+  {
+    "id": "q108",
+    "schema_id": "failure",
+    "schema_order": 9,
+    "item_in_schema": 12,
+    "domain": 2,
+    "text": "Мені важко почати щось нове через страх виявитись гіршим(ою) за інших.",
+    "reverse": false
+  },
+  {
+    "id": "q109",
+    "schema_id": "entitlement",
+    "schema_order": 10,
+    "item_in_schema": 1,
+    "domain": 3,
+    "text": "Мені важко приймати обмеження чи правила, які здаються несправедливими щодо мене.",
+    "reverse": false
+  },
+  {
+    "id": "q110",
+    "schema_id": "entitlement",
+    "schema_order": 10,
+    "item_in_schema": 2,
+    "domain": 3,
+    "text": "Вважаю, що заслуговую на особливе ставлення.",
+    "reverse": false
+  },
+  {
+    "id": "q111",
+    "schema_id": "entitlement",
+    "schema_order": 10,
+    "item_in_schema": 3,
+    "domain": 3,
+    "text": "Мені складно визнавати, коли я неправий(а).",
+    "reverse": false
+  },
+  {
+    "id": "q112",
+    "schema_id": "entitlement",
+    "schema_order": 10,
+    "item_in_schema": 4,
+    "domain": 3,
+    "text": "Очікую, що інші підлаштовуються під мої потреби чи графік.",
+    "reverse": false
+  },
+  {
+    "id": "q113",
+    "schema_id": "entitlement",
+    "schema_order": 10,
+    "item_in_schema": 5,
+    "domain": 3,
+    "text": "Правила, які стосуються \"звичайних людей\", не завжди мають стосуватись мене.",
+    "reverse": false
+  },
+  {
+    "id": "q114",
+    "schema_id": "entitlement",
+    "schema_order": 10,
+    "item_in_schema": 6,
+    "domain": 3,
+    "text": "Мені важко приймати відмову чи \"ні\" від інших.",
+    "reverse": false
+  },
+  {
+    "id": "q115",
+    "schema_id": "entitlement",
+    "schema_order": 10,
+    "item_in_schema": 7,
+    "domain": 3,
+    "text": "Часто відчуваю роздратування, коли мене не ставлять на перше місце.",
+    "reverse": false
+  },
+  {
+    "id": "q116",
+    "schema_id": "entitlement",
+    "schema_order": 10,
+    "item_in_schema": 8,
+    "domain": 3,
+    "text": "Вважаю свої потреби важливішими за потреби більшості інших людей у спільній ситуації.",
+    "reverse": false
+  },
+  {
+    "id": "q117",
+    "schema_id": "entitlement",
+    "schema_order": 10,
+    "item_in_schema": 9,
+    "domain": 3,
+    "text": "Мені важко визнати чужу правоту в суперечці, навіть маючи докази.",
+    "reverse": false
+  },
+  {
+    "id": "q118",
+    "schema_id": "entitlement",
+    "schema_order": 10,
+    "item_in_schema": 10,
+    "domain": 3,
+    "text": "Я так само поважаю обмеження та правила, як очікую цього від інших.",
+    "reverse": true
+  },
+  {
+    "id": "q119",
+    "schema_id": "entitlement",
+    "schema_order": 10,
+    "item_in_schema": 11,
+    "domain": 3,
+    "text": "Відчуваю роздратування, коли доводиться чекати чи стояти в черзі, як усі.",
+    "reverse": false
+  },
+  {
+    "id": "q120",
+    "schema_id": "entitlement",
+    "schema_order": 10,
+    "item_in_schema": 12,
+    "domain": 3,
+    "text": "Мені властиво вважати, що моя думка чи потреби мають більшу вагу за чужі.",
+    "reverse": false
+  },
+  {
+    "id": "q121",
+    "schema_id": "self_control",
+    "schema_order": 11,
+    "item_in_schema": 1,
+    "domain": 3,
+    "text": "Мені важко стримувати імпульси чи емоції.",
+    "reverse": false
+  },
+  {
+    "id": "q122",
+    "schema_id": "self_control",
+    "schema_order": 11,
+    "item_in_schema": 2,
+    "domain": 3,
+    "text": "Часто кидаю справи, якщо вони стають нудними чи складними.",
+    "reverse": false
+  },
+  {
+    "id": "q123",
+    "schema_id": "self_control",
+    "schema_order": 11,
+    "item_in_schema": 3,
+    "domain": 3,
+    "text": "Мені важко довести до кінця рутинні чи неприємні завдання.",
+    "reverse": false
+  },
+  {
+    "id": "q124",
+    "schema_id": "self_control",
+    "schema_order": 11,
+    "item_in_schema": 4,
+    "domain": 3,
+    "text": "Дію імпульсивно, а потім шкодую про наслідки.",
+    "reverse": false
+  },
+  {
+    "id": "q125",
+    "schema_id": "self_control",
+    "schema_order": 11,
+    "item_in_schema": 5,
+    "domain": 3,
+    "text": "Мені складно відкладати задоволення заради довгострокової мети.",
+    "reverse": false
+  },
+  {
+    "id": "q126",
+    "schema_id": "self_control",
+    "schema_order": 11,
+    "item_in_schema": 6,
+    "domain": 3,
+    "text": "Легко відволікаюсь і втрачаю фокус на важливих завданнях.",
+    "reverse": false
+  },
+  {
+    "id": "q127",
+    "schema_id": "self_control",
+    "schema_order": 11,
+    "item_in_schema": 7,
+    "domain": 3,
+    "text": "Мені важко дотримуватись графіку чи розпорядку тривалий час.",
+    "reverse": false
+  },
+  {
+    "id": "q128",
+    "schema_id": "self_control",
+    "schema_order": 11,
+    "item_in_schema": 8,
+    "domain": 3,
+    "text": "У конфліктах мені складно контролювати спалахи роздратування чи гніву.",
+    "reverse": false
+  },
+  {
+    "id": "q129",
+    "schema_id": "self_control",
+    "schema_order": 11,
+    "item_in_schema": 9,
+    "domain": 3,
+    "text": "Часто починаю багато справ одночасно, не завершуючи жодної.",
+    "reverse": false
+  },
+  {
+    "id": "q130",
+    "schema_id": "self_control",
+    "schema_order": 11,
+    "item_in_schema": 10,
+    "domain": 3,
+    "text": "Я здатний(а) послідовно працювати над довгостроковими цілями, навіть коли нецікаво.",
+    "reverse": true
+  },
+  {
+    "id": "q131",
+    "schema_id": "self_control",
+    "schema_order": 11,
+    "item_in_schema": 11,
+    "domain": 3,
+    "text": "Мені важко дотримуватись обіцянок собі щодо звичок чи режиму.",
+    "reverse": false
+  },
+  {
+    "id": "q132",
+    "schema_id": "self_control",
+    "schema_order": 11,
+    "item_in_schema": 12,
+    "domain": 3,
+    "text": "Дисципліна й самоконтроль даються мені значно важче, ніж, здається, іншим людям.",
+    "reverse": false
+  },
+  {
+    "id": "q133",
+    "schema_id": "subjugation",
+    "schema_order": 12,
+    "item_in_schema": 1,
+    "domain": 4,
+    "text": "Часто поступаюсь власними потребами, щоб уникнути конфлікту.",
+    "reverse": false
+  },
+  {
+    "id": "q134",
+    "schema_id": "subjugation",
+    "schema_order": 12,
+    "item_in_schema": 2,
+    "domain": 4,
+    "text": "Боюсь висловлювати незгоду з важливими для мене людьми.",
+    "reverse": false
+  },
+  {
+    "id": "q135",
+    "schema_id": "subjugation",
+    "schema_order": 12,
+    "item_in_schema": 3,
+    "domain": 4,
+    "text": "Мені важко сказати \"ні\", навіть коли прохання мене обтяжує.",
+    "reverse": false
+  },
+  {
+    "id": "q136",
+    "schema_id": "subjugation",
+    "schema_order": 12,
+    "item_in_schema": 4,
+    "domain": 4,
+    "text": "Пригнічую власний гнів, бо боюсь наслідків його вираження.",
+    "reverse": false
+  },
+  {
+    "id": "q137",
+    "schema_id": "subjugation",
+    "schema_order": 12,
+    "item_in_schema": 5,
+    "domain": 4,
+    "text": "Підлаштовуюсь під бажання інших навіть тоді, коли це суперечить моїм власним.",
+    "reverse": false
+  },
+  {
+    "id": "q138",
+    "schema_id": "subjugation",
+    "schema_order": 12,
+    "item_in_schema": 6,
+    "domain": 4,
+    "text": "Відчуваю, що маю \"заслужити\" право на власну думку.",
+    "reverse": false
+  },
+  {
+    "id": "q139",
+    "schema_id": "subjugation",
+    "schema_order": 12,
+    "item_in_schema": 7,
+    "domain": 4,
+    "text": "Мені простіше промовчати, ніж відстояти власну позицію.",
+    "reverse": false
+  },
+  {
+    "id": "q140",
+    "schema_id": "subjugation",
+    "schema_order": 12,
+    "item_in_schema": 8,
+    "domain": 4,
+    "text": "Часто роблю те, чого хочуть інші, навіть якщо сам(а) цього не хочу.",
+    "reverse": false
+  },
+  {
+    "id": "q141",
+    "schema_id": "subjugation",
+    "schema_order": 12,
+    "item_in_schema": 9,
+    "domain": 4,
+    "text": "Боюсь, що вираження власних потреб призведе до покарання чи відкидання.",
+    "reverse": false
+  },
+  {
+    "id": "q142",
+    "schema_id": "subjugation",
+    "schema_order": 12,
+    "item_in_schema": 10,
+    "domain": 4,
+    "text": "Я можу вільно висловлювати незгоду з близькими людьми, коли це потрібно.",
+    "reverse": true
+  },
+  {
+    "id": "q143",
+    "schema_id": "subjugation",
+    "schema_order": 12,
+    "item_in_schema": 11,
+    "domain": 4,
+    "text": "Відчуваю образу через постійне поступання іншим, але рідко це проговорюю.",
+    "reverse": false
+  },
+  {
+    "id": "q144",
+    "schema_id": "subjugation",
+    "schema_order": 12,
+    "item_in_schema": 12,
+    "domain": 4,
+    "text": "Мені важко захистити власні межі у стосунках, де є дисбаланс влади.",
+    "reverse": false
+  },
+  {
+    "id": "q145",
+    "schema_id": "self_sacrifice",
+    "schema_order": 13,
+    "item_in_schema": 1,
+    "domain": 4,
+    "text": "Ставлю потреби інших вище за власні майже завжди.",
+    "reverse": false
+  },
+  {
+    "id": "q146",
+    "schema_id": "self_sacrifice",
+    "schema_order": 13,
+    "item_in_schema": 2,
+    "domain": 4,
+    "text": "Відчуваю провину, коли турбуюсь про себе.",
+    "reverse": false
+  },
+  {
+    "id": "q147",
+    "schema_id": "self_sacrifice",
+    "schema_order": 13,
+    "item_in_schema": 3,
+    "domain": 4,
+    "text": "Мені важко відпочивати, коли знаю, що комусь потрібна допомога.",
+    "reverse": false
+  },
+  {
+    "id": "q148",
+    "schema_id": "self_sacrifice",
+    "schema_order": 13,
+    "item_in_schema": 4,
+    "domain": 4,
+    "text": "Часто ігнорую власну втому чи виснаження заради інших.",
+    "reverse": false
+  },
+  {
+    "id": "q149",
+    "schema_id": "self_sacrifice",
+    "schema_order": 13,
+    "item_in_schema": 5,
+    "domain": 4,
+    "text": "Відчуваю відповідальність за емоційний стан близьких людей.",
+    "reverse": false
+  },
+  {
+    "id": "q150",
+    "schema_id": "self_sacrifice",
+    "schema_order": 13,
+    "item_in_schema": 6,
+    "domain": 4,
+    "text": "Мені важко приймати допомогу — простіше самому(ій) допомагати іншим.",
+    "reverse": false
+  },
+  {
+    "id": "q151",
+    "schema_id": "self_sacrifice",
+    "schema_order": 13,
+    "item_in_schema": 7,
+    "domain": 4,
+    "text": "Часто жертвую власним часом і планами заради потреб оточення.",
+    "reverse": false
+  },
+  {
+    "id": "q152",
+    "schema_id": "self_sacrifice",
+    "schema_order": 13,
+    "item_in_schema": 8,
+    "domain": 4,
+    "text": "Мене засмучує, коли інші не помічають моїх жертв заради них.",
+    "reverse": false
+  },
+  {
+    "id": "q153",
+    "schema_id": "self_sacrifice",
+    "schema_order": 13,
+    "item_in_schema": 9,
+    "domain": 4,
+    "text": "Мені складно встановити межу між турботою про інших і власним виснаженням.",
+    "reverse": false
+  },
+  {
+    "id": "q154",
+    "schema_id": "self_sacrifice",
+    "schema_order": 13,
+    "item_in_schema": 10,
+    "domain": 4,
+    "text": "Я можу дбати про інших, не забуваючи піклуватись і про себе.",
+    "reverse": true
+  },
+  {
+    "id": "q155",
+    "schema_id": "self_sacrifice",
+    "schema_order": 13,
+    "item_in_schema": 11,
+    "domain": 4,
+    "text": "Відчуваю, що мушу компенсувати брак турботи інших постійною самовіддачею.",
+    "reverse": false
+  },
+  {
+    "id": "q156",
+    "schema_id": "self_sacrifice",
+    "schema_order": 13,
+    "item_in_schema": 12,
+    "domain": 4,
+    "text": "Моя самооцінка частково залежить від того, наскільки я корисний(а) іншим.",
+    "reverse": false
+  },
+  {
+    "id": "q157",
+    "schema_id": "approval",
+    "schema_order": 14,
+    "item_in_schema": 1,
+    "domain": 4,
+    "text": "Моя самооцінка сильно залежить від визнання інших.",
+    "reverse": false
+  },
+  {
+    "id": "q158",
+    "schema_id": "approval",
+    "schema_order": 14,
+    "item_in_schema": 2,
+    "domain": 4,
+    "text": "Важливі рішення ухвалюю з огляду на те, що подумають люди.",
+    "reverse": false
+  },
+  {
+    "id": "q159",
+    "schema_id": "approval",
+    "schema_order": 14,
+    "item_in_schema": 3,
+    "domain": 4,
+    "text": "Мені важливо справляти хороше враження навіть на малознайомих людей.",
+    "reverse": false
+  },
+  {
+    "id": "q160",
+    "schema_id": "approval",
+    "schema_order": 14,
+    "item_in_schema": 4,
+    "domain": 4,
+    "text": "Я змінюю власну поведінку залежно від того, чиє схвалення хочу отримати.",
+    "reverse": false
+  },
+  {
+    "id": "q161",
+    "schema_id": "approval",
+    "schema_order": 14,
+    "item_in_schema": 5,
+    "domain": 4,
+    "text": "Досягнення менш цінні для мене, якщо їх ніхто не помітив.",
+    "reverse": false
+  },
+  {
+    "id": "q162",
+    "schema_id": "approval",
+    "schema_order": 14,
+    "item_in_schema": 6,
+    "domain": 4,
+    "text": "Мені важко почуватись добре, якщо хтось мною незадоволений.",
+    "reverse": false
+  },
+  {
+    "id": "q163",
+    "schema_id": "approval",
+    "schema_order": 14,
+    "item_in_schema": 7,
+    "domain": 4,
+    "text": "Часто шукаю підтвердження, що я роблю все правильно.",
+    "reverse": false
+  },
+  {
+    "id": "q164",
+    "schema_id": "approval",
+    "schema_order": 14,
+    "item_in_schema": 8,
+    "domain": 4,
+    "text": "Статус, зовнішній вигляд чи визнання важать для мене більше, ніж внутрішнє відчуття задоволення.",
+    "reverse": false
+  },
+  {
+    "id": "q165",
+    "schema_id": "approval",
+    "schema_order": 14,
+    "item_in_schema": 9,
+    "domain": 4,
+    "text": "Мені складно діяти всупереч очікуванням оточення, навіть коли впевнений(а) у своїй правоті.",
+    "reverse": false
+  },
+  {
+    "id": "q166",
+    "schema_id": "approval",
+    "schema_order": 14,
+    "item_in_schema": 10,
+    "domain": 4,
+    "text": "Моя самооцінка спирається насамперед на власні внутрішні критерії, а не на думку інших.",
+    "reverse": true
+  },
+  {
+    "id": "q167",
+    "schema_id": "approval",
+    "schema_order": 14,
+    "item_in_schema": 11,
+    "domain": 4,
+    "text": "Порівнюю себе з іншими за рівнем визнання чи статусу.",
+    "reverse": false
+  },
+  {
+    "id": "q168",
+    "schema_id": "approval",
+    "schema_order": 14,
+    "item_in_schema": 12,
+    "domain": 4,
+    "text": "Відчуваю тривогу, коли не отримую очікуваного схвалення від значущих людей.",
+    "reverse": false
+  },
+  {
+    "id": "q169",
+    "schema_id": "negativity",
+    "schema_order": 15,
+    "item_in_schema": 1,
+    "domain": 5,
+    "text": "Схильний(а) зосереджуватись на негативних аспектах ситуації.",
+    "reverse": false
+  },
+  {
+    "id": "q170",
+    "schema_id": "negativity",
+    "schema_order": 15,
+    "item_in_schema": 2,
+    "domain": 5,
+    "text": "Постійно очікую, що щось піде не так.",
+    "reverse": false
+  },
+  {
+    "id": "q171",
+    "schema_id": "negativity",
+    "schema_order": 15,
+    "item_in_schema": 3,
+    "domain": 5,
+    "text": "Мені важко радіти хорошим подіям, бо чекаю на \"підступ\" чи розчарування.",
+    "reverse": false
+  },
+  {
+    "id": "q172",
+    "schema_id": "negativity",
+    "schema_order": 15,
+    "item_in_schema": 4,
+    "domain": 5,
+    "text": "Навіть при позитивному розвитку подій шукаю приховані ризики.",
+    "reverse": false
+  },
+  {
+    "id": "q173",
+    "schema_id": "negativity",
+    "schema_order": 15,
+    "item_in_schema": 5,
+    "domain": 5,
+    "text": "Часто прогнозую невдачу ще до того, як почав(ла) справу.",
+    "reverse": false
+  },
+  {
+    "id": "q174",
+    "schema_id": "negativity",
+    "schema_order": 15,
+    "item_in_schema": 6,
+    "domain": 5,
+    "text": "Мені важко довго втримувати оптимістичний настрій.",
+    "reverse": false
+  },
+  {
+    "id": "q175",
+    "schema_id": "negativity",
+    "schema_order": 15,
+    "item_in_schema": 7,
+    "domain": 5,
+    "text": "Схильний(а) занепокоюватись через речі, які ще не сталися.",
+    "reverse": false
+  },
+  {
+    "id": "q176",
+    "schema_id": "negativity",
+    "schema_order": 15,
+    "item_in_schema": 8,
+    "domain": 5,
+    "text": "Помічаю недоліки швидше й глибше, ніж переваги ситуації.",
+    "reverse": false
+  },
+  {
+    "id": "q177",
+    "schema_id": "negativity",
+    "schema_order": 15,
+    "item_in_schema": 9,
+    "domain": 5,
+    "text": "Мій внутрішній голос частіше песимістичний, ніж підбадьорливий.",
+    "reverse": false
+  },
+  {
+    "id": "q178",
+    "schema_id": "negativity",
+    "schema_order": 15,
+    "item_in_schema": 10,
+    "domain": 5,
+    "text": "Я здатний(а) бачити позитивні можливості навіть у складних ситуаціях.",
+    "reverse": true
+  },
+  {
+    "id": "q179",
+    "schema_id": "negativity",
+    "schema_order": 15,
+    "item_in_schema": 11,
+    "domain": 5,
+    "text": "Тривога про можливі негативні наслідки супроводжує більшість моїх рішень.",
+    "reverse": false
+  },
+  {
+    "id": "q180",
+    "schema_id": "negativity",
+    "schema_order": 15,
+    "item_in_schema": 12,
+    "domain": 5,
+    "text": "Мені важко відпустити занепокоєння навіть після вдалого завершення справи.",
+    "reverse": false
+  },
+  {
+    "id": "q181",
+    "schema_id": "emotional_inhibition",
+    "schema_order": 16,
+    "item_in_schema": 1,
+    "domain": 5,
+    "text": "Мені важко відкрито виражати емоції.",
+    "reverse": false
+  },
+  {
+    "id": "q182",
+    "schema_id": "emotional_inhibition",
+    "schema_order": 16,
+    "item_in_schema": 2,
+    "domain": 5,
+    "text": "Уникаю проявляти гнів або радість на людях.",
+    "reverse": false
+  },
+  {
+    "id": "q183",
+    "schema_id": "emotional_inhibition",
+    "schema_order": 16,
+    "item_in_schema": 3,
+    "domain": 5,
+    "text": "Приховую свої справжні почуття навіть від близьких людей.",
+    "reverse": false
+  },
+  {
+    "id": "q184",
+    "schema_id": "emotional_inhibition",
+    "schema_order": 16,
+    "item_in_schema": 4,
+    "domain": 5,
+    "text": "Мені некомфортно, коли інші відкрито проявляють сильні емоції.",
+    "reverse": false
+  },
+  {
+    "id": "q185",
+    "schema_id": "emotional_inhibition",
+    "schema_order": 16,
+    "item_in_schema": 5,
+    "domain": 5,
+    "text": "Вважаю за краще залишатись стриманим(ою), навіть коли всередині сильні почуття.",
+    "reverse": false
+  },
+  {
+    "id": "q186",
+    "schema_id": "emotional_inhibition",
+    "schema_order": 16,
+    "item_in_schema": 6,
+    "domain": 5,
+    "text": "Мені важко плакати чи проявляти вразливість перед іншими.",
+    "reverse": false
+  },
+  {
+    "id": "q187",
+    "schema_id": "emotional_inhibition",
+    "schema_order": 16,
+    "item_in_schema": 7,
+    "domain": 5,
+    "text": "Аналізую емоції раціонально замість того, щоб просто їх проживати.",
+    "reverse": false
+  },
+  {
+    "id": "q188",
+    "schema_id": "emotional_inhibition",
+    "schema_order": 16,
+    "item_in_schema": 8,
+    "domain": 5,
+    "text": "Боюсь втратити контроль, якщо дозволю собі виразити емоції повністю.",
+    "reverse": false
+  },
+  {
+    "id": "q189",
+    "schema_id": "emotional_inhibition",
+    "schema_order": 16,
+    "item_in_schema": 9,
+    "domain": 5,
+    "text": "Оточення часто не здогадується про мій справжній емоційний стан.",
+    "reverse": false
+  },
+  {
+    "id": "q190",
+    "schema_id": "emotional_inhibition",
+    "schema_order": 16,
+    "item_in_schema": 10,
+    "domain": 5,
+    "text": "Мені комфортно виражати широкий спектр емоцій у безпечному середовищі.",
+    "reverse": true
+  },
+  {
+    "id": "q191",
+    "schema_id": "emotional_inhibition",
+    "schema_order": 16,
+    "item_in_schema": 11,
+    "domain": 5,
+    "text": "Спонтанність і імпульсивне вираження почуттів здаються мені небезпечними.",
+    "reverse": false
+  },
+  {
+    "id": "q192",
+    "schema_id": "emotional_inhibition",
+    "schema_order": 16,
+    "item_in_schema": 12,
+    "domain": 5,
+    "text": "Мені складно \"просто побути\" в емоції, не намагаючись одразу її контролювати.",
+    "reverse": false
+  },
+  {
+    "id": "q193",
+    "schema_id": "unrelenting_standards",
+    "schema_order": 17,
+    "item_in_schema": 1,
+    "domain": 5,
+    "text": "Ставлю до себе дуже високі вимоги в усьому.",
+    "reverse": false
+  },
+  {
+    "id": "q194",
+    "schema_id": "unrelenting_standards",
+    "schema_order": 17,
+    "item_in_schema": 2,
+    "domain": 5,
+    "text": "Рідко задоволений(а) результатами своєї роботи.",
+    "reverse": false
+  },
+  {
+    "id": "q195",
+    "schema_id": "unrelenting_standards",
+    "schema_order": 17,
+    "item_in_schema": 3,
+    "domain": 5,
+    "text": "Мені важко визнати справу завершеною, доки вона не бездоганна.",
+    "reverse": false
+  },
+  {
+    "id": "q196",
+    "schema_id": "unrelenting_standards",
+    "schema_order": 17,
+    "item_in_schema": 4,
+    "domain": 5,
+    "text": "Витрачаю значно більше часу на деталі, ніж це виправдано результатом.",
+    "reverse": false
+  },
+  {
+    "id": "q197",
+    "schema_id": "unrelenting_standards",
+    "schema_order": 17,
+    "item_in_schema": 5,
+    "domain": 5,
+    "text": "Порівнюю власні результати з ідеальним стандартом, а не з реальними обставинами.",
+    "reverse": false
+  },
+  {
+    "id": "q198",
+    "schema_id": "unrelenting_standards",
+    "schema_order": 17,
+    "item_in_schema": 6,
+    "domain": 5,
+    "text": "Відпочинок здається мені \"втраченим часом\", якщо не досягнуто достатньо.",
+    "reverse": false
+  },
+  {
+    "id": "q199",
+    "schema_id": "unrelenting_standards",
+    "schema_order": 17,
+    "item_in_schema": 7,
+    "domain": 5,
+    "text": "Мені важко похвалити себе навіть за об'єктивно хороший результат.",
+    "reverse": false
+  },
+  {
+    "id": "q200",
+    "schema_id": "unrelenting_standards",
+    "schema_order": 17,
+    "item_in_schema": 8,
+    "domain": 5,
+    "text": "Відчуваю тривогу, коли щось зроблено \"просто добре\", а не ідеально.",
+    "reverse": false
+  },
+  {
+    "id": "q201",
+    "schema_id": "unrelenting_standards",
+    "schema_order": 17,
+    "item_in_schema": 9,
+    "domain": 5,
+    "text": "Продуктивність і досягнення сильно впливають на моє відчуття власної цінності.",
+    "reverse": false
+  },
+  {
+    "id": "q202",
+    "schema_id": "unrelenting_standards",
+    "schema_order": 17,
+    "item_in_schema": 10,
+    "domain": 5,
+    "text": "Я можу приймати результат як \"достатньо хороший\", не вимагаючи ідеальності.",
+    "reverse": true
+  },
+  {
+    "id": "q203",
+    "schema_id": "unrelenting_standards",
+    "schema_order": 17,
+    "item_in_schema": 11,
+    "domain": 5,
+    "text": "Мені важко балансувати між роботою/навчанням та відпочинком.",
+    "reverse": false
+  },
+  {
+    "id": "q204",
+    "schema_id": "unrelenting_standards",
+    "schema_order": 17,
+    "item_in_schema": 12,
+    "domain": 5,
+    "text": "Часто відчуваю, що маю встигнути й досягти більше, ніж дозволяє час чи ресурс.",
+    "reverse": false
+  },
+  {
+    "id": "q205",
+    "schema_id": "punitiveness",
+    "schema_order": 18,
+    "item_in_schema": 1,
+    "domain": 5,
+    "text": "Вважаю, що люди (включно зі мною) заслуговують на покарання за помилки.",
+    "reverse": false
+  },
+  {
+    "id": "q206",
+    "schema_id": "punitiveness",
+    "schema_order": 18,
+    "item_in_schema": 2,
+    "domain": 5,
+    "text": "Мені важко пробачати собі промахи.",
+    "reverse": false
+  },
+  {
+    "id": "q207",
+    "schema_id": "punitiveness",
+    "schema_order": 18,
+    "item_in_schema": 3,
+    "domain": 5,
+    "text": "Коли хтось (включно зі мною) помиляється, перша реакція — звинувачення, а не розуміння.",
+    "reverse": false
+  },
+  {
+    "id": "q208",
+    "schema_id": "punitiveness",
+    "schema_order": 18,
+    "item_in_schema": 4,
+    "domain": 5,
+    "text": "Внутрішній голос після помилки буває суворим і засуджуючим.",
+    "reverse": false
+  },
+  {
+    "id": "q209",
+    "schema_id": "punitiveness",
+    "schema_order": 18,
+    "item_in_schema": 5,
+    "domain": 5,
+    "text": "Мені складно проявляти співчуття до людей, які \"самі винні\" у своїх проблемах.",
+    "reverse": false
+  },
+  {
+    "id": "q210",
+    "schema_id": "punitiveness",
+    "schema_order": 18,
+    "item_in_schema": 6,
+    "domain": 5,
+    "text": "Довго \"картаю\" себе за минулі помилки, навіть дрібні.",
+    "reverse": false
+  },
+  {
+    "id": "q211",
+    "schema_id": "punitiveness",
+    "schema_order": 18,
+    "item_in_schema": 7,
+    "domain": 5,
+    "text": "Вважаю, що прощення без покарання — це слабкість.",
+    "reverse": false
+  },
+  {
+    "id": "q212",
+    "schema_id": "punitiveness",
+    "schema_order": 18,
+    "item_in_schema": 8,
+    "domain": 5,
+    "text": "Мені важко відпустити злість на людину, яка мене підвела, навіть після вибачень.",
+    "reverse": false
+  },
+  {
+    "id": "q213",
+    "schema_id": "punitiveness",
+    "schema_order": 18,
+    "item_in_schema": 9,
+    "domain": 5,
+    "text": "Оцінюю себе суворіше, ніж оцінив(ла) би іншу людину в такій самій ситуації.",
+    "reverse": false
+  },
+  {
+    "id": "q214",
+    "schema_id": "punitiveness",
+    "schema_order": 18,
+    "item_in_schema": 10,
+    "domain": 5,
+    "text": "Я здатний(а) ставитись до власних помилок зі співчуттям, а не суворим осудом.",
+    "reverse": true
+  },
+  {
+    "id": "q215",
+    "schema_id": "punitiveness",
+    "schema_order": 18,
+    "item_in_schema": 11,
+    "domain": 5,
+    "text": "Відчуваю, що заслуговую на суворе ставлення до себе, коли не виправдовую власних очікувань.",
+    "reverse": false
+  },
+  {
+    "id": "q216",
+    "schema_id": "punitiveness",
+    "schema_order": 18,
+    "item_in_schema": 12,
+    "domain": 5,
+    "text": "Мені важко залишити минулі провини (свої чи чужі) без \"покарання\" — словом чи дією.",
+    "reverse": false
+  }
+]

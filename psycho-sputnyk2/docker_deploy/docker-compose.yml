@@ -1,0 +1,38 @@
+# Psycho-Sputnyk — local deploy.
+# Run: docker compose up -d streamlit
+# Healthcheck uses Streamlit's built-in /_stcore/health endpoint.
+#
+# NOTE: the previous docker-compose.yml pointed at
+# bots/streamlit/requirements.txt, which doesn't exist in this bundle.
+# The real app currently lives at bots/streamlit_app/ (see app.py + data.py
+# there). This file targets that actual path — if you rename/move the app,
+# update the Dockerfile's COPY lines to match.
+
+services:
+  streamlit:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8501:8501"
+    environment:
+      APP_LOCALE: ${APP_LOCALE:-UA}
+      CRISIS_7333_ENABLED: ${CRISIS_7333_ENABLED:-true}
+      CRISIS_EMERGENCY_ENABLED: ${CRISIS_EMERGENCY_ENABLED:-true}
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "--fail", "http://localhost:8501/_stcore/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 20s
+
+  # telegram:
+  #   build:
+  #     context: .
+  #     dockerfile: Dockerfile.telegram
+  #   env_file: .env
+  #   environment:
+  #     TELEGRAM_BOT_TOKEN: ${TELEGRAM_BOT_TOKEN}
+  #     APP_LOCALE: ${APP_LOCALE:-UA}
+  #   restart: unless-stopped
